@@ -1,0 +1,2 @@
+# Python 3.10+ (BLE bridge / optional UDP probe)
+bleak>=1.0
